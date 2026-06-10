@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 320px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0d0d0d;
+      color: #f0ece4;
+      padding: 16px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #222;
+    }
+    .logo {
+      width: 28px;
+      height: 28px;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .header h1 { font-size: 16px; font-weight: 700; }
+    .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .tool-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #222;
+      background: #141414;
+      color: #f0ece4;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 500;
+      transition: all 0.15s;
+    }
+    .tool-btn:hover { border-color: #6366f1; background: #6366f110; }
+    .open-all {
+      width: 100%;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #6366f1;
+      background: transparent;
+      color: #6366f1;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.15s;
+    }
+    .open-all:hover { background: #6366f1; color: white; }
+    .footer {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #222;
+      text-align: center;
+      font-size: 10px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">P</div>
+    <h1>PDForge</h1>
+  </div>
+  <div class="tools">
+    <button class="tool-btn" data-tool="merge"><span class="icon">+</span> Merge</button>
+    <button class="tool-btn" data-tool="split"><span class="icon">/</span> Split</button>
+    <button class="tool-btn" data-tool="compress"><span class="icon">↓</span> Compress</button>
+    <button class="tool-btn" data-tool="view"><span class="icon">👁</span> View</button>
+    <button class="tool-btn" data-tool="sign"><span class="icon">✍</span> Sign</button>
+    <button class="tool-btn" data-tool="redact"><span class="icon">█</span> Redact</button>
+    <button class="tool-btn" data-tool="ocr"><span class="icon">A</span> OCR</button>
+    <button class="tool-btn" data-tool="compare"><span class="icon">≠</span> Compare</button>
+  </div>
+  <button class="open-all" id="open-all">Open PDForge</button>
+  <div class="footer">100% client-side · No file uploads</div>
+  <script src="popup.js"></script>
+</body>
+</html>
